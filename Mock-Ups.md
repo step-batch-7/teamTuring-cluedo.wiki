@@ -1,9 +1,9 @@
-##  Create Game
-![create game page](https://user-images.githubusercontent.com/26194323/75513130-d310d780-5a19-11ea-947b-e4cb9464452b.jpg)
+* ##  Create Game
+ ![create game page](https://user-images.githubusercontent.com/26194323/75513130-d310d780-5a19-11ea-947b-e4cb9464452b.jpg)
 
-## Join Game
-![join game page](https://user-images.githubusercontent.com/26194323/75513302-811c8180-5a1a-11ea-9b64-3d123ba74bf5.jpg)
+* ## Join Game
+ ![join game page](https://user-images.githubusercontent.com/26194323/75513302-811c8180-5a1a-11ea-9b64-3d123ba74bf5.jpg)
 
-## loading Page 
+* ## Loading Page 
       (waiting for users to join)
-![loading page](https://user-images.githubusercontent.com/26194323/75513308-84b00880-5a1a-11ea-9ab4-6f786c46cb03.jpg)
+ ![loading page](https://user-images.githubusercontent.com/26194323/75513308-84b00880-5a1a-11ea-9ab4-6f786c46cb03.jpg)
