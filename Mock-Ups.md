@@ -3,3 +3,7 @@
 
 ## Join Game
 ![join game page](https://user-images.githubusercontent.com/26194323/75513302-811c8180-5a1a-11ea-9b64-3d123ba74bf5.jpg)
+
+## loading Page 
+      (waiting for users to join)
+![loading page](https://user-images.githubusercontent.com/26194323/75513308-84b00880-5a1a-11ea-9ab4-6f786c46cb03.jpg)
