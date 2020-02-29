@@ -9,7 +9,8 @@
  ![join game page](https://user-images.githubusercontent.com/58026402/75605417-ae475d80-5b08-11ea-83df-b954b1b482b4.png)
 
 ###   3. Waiting for players to join
- ![loading page](https://user-images.githubusercontent.com/26194323/75513308-84b00880-5a1a-11ea-9ab4-6f786c46cb03.jpg)
+ ![waiting page](https://user-images.githubusercontent.com/58026402/75605443-df279280-5b08-11ea-9805-a5d718a4ffd9.png)
+
 
 * ## Game Page
     ### 1. With activities log shown
