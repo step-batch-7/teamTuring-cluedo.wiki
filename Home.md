@@ -18,6 +18,18 @@
 * Candlestick
 * Pistol
 
-3. Deck of cards for each of 6 suspects, 6 weapons, and 9 rooms.
-4. Confidential case envelope.
+3. 9 rooms
+* Conservatory
+* Billiard Room
+* Library
+* Study Room
+* Hall
+* Lounge
+* Dining Room
+* Kitchen
+* Ball Room
+
+
+4. Deck of cards for each of 6 suspects, 6 weapons, and 9 rooms.
+5. Confidential case envelope.
 
