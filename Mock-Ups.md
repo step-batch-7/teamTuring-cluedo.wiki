@@ -14,6 +14,7 @@
 
 * ## Game Page
     ### 1. With activities log shown
- ![activities page](https://user-images.githubusercontent.com/26194323/75604815-cae09700-5b02-11ea-914e-13797df1af29.jpeg) 
+ ![activities page](https://user-images.githubusercontent.com/58026402/75605508-7e4c8a00-5b09-11ea-908d-f22115ac1519.png)
+
   ### 2. With notes shown
 ![notes page](https://user-images.githubusercontent.com/26194323/75605131-0af54900-5b06-11ea-8dbd-15e5f0f0ead6.png)
