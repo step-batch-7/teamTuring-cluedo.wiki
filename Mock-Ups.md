@@ -23,18 +23,27 @@
 * ## Popups
    ### 1. When the player enters the room
 ![inside room](https://user-images.githubusercontent.com/58026402/75608451-861a2780-5b25-11ea-9c1b-bd61b5a60b88.png)
+
    ### 2. When the player is already in the room and haven't suspected from that room in last turn 
 #### a. for rooms without secret passage
 ![inside room](https://user-images.githubusercontent.com/58026402/75608451-861a2780-5b25-11ea-9c1b-bd61b5a60b88.png)
+
 #### b. for rooms with secret passage
+![inside room with secret passage](https://user-images.githubusercontent.com/58026402/75608546-5e778f00-5b26-11ea-9e31-d59cb25d3a4f.png)
    ### 3. When the player is already in the room and has suspected from that room in last turn 
-#### a. for rooms without secret passage
-#### b. for rooms with secret passage you will directly get the dice to roll
+#### a. for rooms without secret passage  you will directly get the dice to roll
+ ![suspected room without secret passage](https://user-images.githubusercontent.com/58026402/75605508-7e4c8a00-5b09-11ea-908d-f22115ac1519.png)
+
+#### b. for rooms with secret passage
+![suspected room with secret passage](https://user-images.githubusercontent.com/58026402/75608596-f1182e00-5b26-11ea-8ddf-055e4ffb42ec.png)
    ### 4. When player wants to suspect/accuse
+
    ### 5. When player has a card to rule out the suspicion
+
    ### 6. After player has made a suspicion
 #### a. someone ruled out
 #### b. Nobody has the card to rule out the suspicion
+
    ### 7. After player has made a accusation
 #### a. Accusation is wrong
 #### b. Accusation is right
