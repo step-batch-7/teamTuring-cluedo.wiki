@@ -25,6 +25,7 @@
 ![inside room](https://user-images.githubusercontent.com/58026402/75608451-861a2780-5b25-11ea-9c1b-bd61b5a60b88.png)
    ### 2. When the player is already in the room and haven't suspected from that room in last turn 
 #### a. for rooms without secret passage
+![inside room](https://user-images.githubusercontent.com/58026402/75608451-861a2780-5b25-11ea-9c1b-bd61b5a60b88.png)
 #### b. for rooms with secret passage
    ### 3. When the player is already in the room and has suspected from that room in last turn 
 #### a. for rooms without secret passage
