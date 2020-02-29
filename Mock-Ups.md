@@ -36,7 +36,9 @@
 
 #### b. for rooms with secret passage
 ![suspected room with secret passage](https://user-images.githubusercontent.com/58026402/75608596-f1182e00-5b26-11ea-8ddf-055e4ffb42ec.png)
+
    ### 4. When player wants to suspect/accuse
+![suspect or accuse](https://user-images.githubusercontent.com/58026402/75608706-fa55ca80-5b27-11ea-9629-6865066cc77c.png)
 
    ### 5. When player has a card to rule out the suspicion
 ![rule_out_page](https://user-images.githubusercontent.com/56071561/75608592-ecec1080-5b26-11ea-815a-45809cde106f.png)
