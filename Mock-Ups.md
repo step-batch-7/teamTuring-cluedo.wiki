@@ -22,7 +22,7 @@
 
 * ## Popups
    ### 1. When the player enters the room
-![inside room](https://user-images.githubusercontent.com/58026402/75606933-1a7d8d80-5b18-11ea-9661-bbbb37b34191.png)
+![inside room](https://user-images.githubusercontent.com/58026402/75608451-861a2780-5b25-11ea-9c1b-bd61b5a60b88.png)
    ### 2. When the player is already in the room and haven't suspected from that room in last turn 
 #### a. for rooms without secret passage
 #### b. for rooms with secret passage
