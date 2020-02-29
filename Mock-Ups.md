@@ -7,3 +7,6 @@
 * ## Loading Page 
       (waiting for users to join)
  ![loading page](https://user-images.githubusercontent.com/26194323/75513308-84b00880-5a1a-11ea-9ab4-6f786c46cb03.jpg)
+
+* ## Game Page
+ ![game page](https://user-images.githubusercontent.com/26194323/75604815-cae09700-5b02-11ea-914e-13797df1af29.jpeg)
