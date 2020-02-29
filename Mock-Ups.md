@@ -39,6 +39,7 @@
    ### 4. When player wants to suspect/accuse
 
    ### 5. When player has a card to rule out the suspicion
+![rule_out_page](https://user-images.githubusercontent.com/56071561/75608592-ecec1080-5b26-11ea-815a-45809cde106f.png
 
    ### 6. After player has made a suspicion
 #### a. someone ruled out
