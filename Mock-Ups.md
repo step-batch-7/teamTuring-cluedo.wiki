@@ -30,6 +30,7 @@
 
 #### b. for rooms with secret passage
 ![inside room with secret passage](https://user-images.githubusercontent.com/58026402/75608546-5e778f00-5b26-11ea-9e31-d59cb25d3a4f.png)
+
    ### 3. When the player is already in the room and has suspected from that room in last turn 
 #### a. for rooms without secret passage  you will directly get the dice to roll
  ![suspected room without secret passage](https://user-images.githubusercontent.com/58026402/75605508-7e4c8a00-5b09-11ea-908d-f22115ac1519.png)
@@ -45,8 +46,14 @@
 
    ### 6. After player has made a suspicion
 #### a. someone ruled out
+![ruled out](https://user-images.githubusercontent.com/58026402/75608735-54569000-5b28-11ea-839b-f0b716d411f7.png)
+
 #### b. Nobody has the card to rule out the suspicion
+![no one ruled out](https://user-images.githubusercontent.com/58026402/75608772-9e3f7600-5b28-11ea-80d8-01bc59d11d46.png)
 
    ### 7. After player has made a accusation
 #### a. Accusation is wrong
+![wrong accusation](https://user-images.githubusercontent.com/58026402/75608802-d8107c80-5b28-11ea-9cf0-3caf22d977a5.png)
+
 #### b. Accusation is right
+![right accusation](https://user-images.githubusercontent.com/58026402/75608829-08f0b180-5b29-11ea-8736-9dd291e123b3.png)
