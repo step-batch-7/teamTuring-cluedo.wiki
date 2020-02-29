@@ -8,6 +8,7 @@
 ###   2. Join Game
  ![join game page](https://user-images.githubusercontent.com/58026402/75605417-ae475d80-5b08-11ea-83df-b954b1b482b4.png)
 
+
 ###   3. Waiting for players to join
  ![waiting page](https://user-images.githubusercontent.com/58026402/75605443-df279280-5b08-11ea-9805-a5d718a4ffd9.png)
 
@@ -18,3 +19,20 @@
 
   ### 2. With notes shown
 ![notes page](https://user-images.githubusercontent.com/26194323/75605131-0af54900-5b06-11ea-8dbd-15e5f0f0ead6.png)
+
+* ## Popups
+   ### 1. When the player enters the room
+   ### 2. When the player is already in the room and haven't suspected from that room in last turn 
+     #### a. for rooms without secret passage
+     #### b. for rooms with secret passage
+   ### 3. When the player is already in the room and has suspected from that room in last turn 
+     #### a. for rooms without secret passage
+     #### b. for rooms with secret passage you will directly get the dice to roll
+   ### 4. When player wants to suspect/accuse
+   ### 5. When player has a card to rule out the suspicion
+   ### 6. After player has made a suspicion
+     #### a. someone ruled out
+     #### b. Nobody has the card to rule out the suspicion
+   ### 7. After player has made a accusation
+     #### a. Accusation is wrong
+     #### b. Accusation is right
