@@ -24,16 +24,16 @@
    ### 1. When the player enters the room
 ![inside room](https://user-images.githubusercontent.com/58026402/75606933-1a7d8d80-5b18-11ea-9661-bbbb37b34191.png)
    ### 2. When the player is already in the room and haven't suspected from that room in last turn 
-     #### a. for rooms without secret passage
-     #### b. for rooms with secret passage
+#### a. for rooms without secret passage
+#### b. for rooms with secret passage
    ### 3. When the player is already in the room and has suspected from that room in last turn 
-     #### a. for rooms without secret passage
-     #### b. for rooms with secret passage you will directly get the dice to roll
+#### a. for rooms without secret passage
+#### b. for rooms with secret passage you will directly get the dice to roll
    ### 4. When player wants to suspect/accuse
    ### 5. When player has a card to rule out the suspicion
    ### 6. After player has made a suspicion
-     #### a. someone ruled out
-     #### b. Nobody has the card to rule out the suspicion
+#### a. someone ruled out
+#### b. Nobody has the card to rule out the suspicion
    ### 7. After player has made a accusation
-     #### a. Accusation is wrong
-     #### b. Accusation is right
+#### a. Accusation is wrong
+#### b. Accusation is right
