@@ -3,4 +3,4 @@
 ![GameFlow](images/game_flow.svg)
 
 * ## User Journey
-![userJourney](https://user-images.githubusercontent.com/26194323/75513325-92fe2480-5a1a-11ea-9156-2f6bc28b7501.jpg)
+![userJourney](images/user_journey.svg)
