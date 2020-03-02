@@ -10,6 +10,8 @@
     5.  Mrs. White
     6.  Mrs. Peacock
 
+![characters](images/jpeg/characters.jpg)
+
   ### Six miniature weapons
     1. Rope
     2. Lead Pipe
