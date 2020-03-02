@@ -1,18 +1,18 @@
 ## Game Components
-  ### Game board
+  ### 1. Game board
 ![homePage](images/png/activity.png)
 
-  ### Six characters each representing one of the suspects
+  ### 2. Six characters each representing one of the suspects
     1.  Professor Plum
-    2.  Mrs. White
-    3.  Mr. Green
+    2.  Mr. Green
+    3.  Mrs. White
     4.  Mrs. Peacock
     5.  Colonel Mustard
     6.  Miss Scarlet
 
 ![characters](images/jpeg/characters.jpg)
 
-  ### Six miniature weapons
+  ### 3. Six miniature weapons
     1. Revolver
     2. Dagger
     3. Lead Pipe
@@ -21,7 +21,7 @@
     6. Wrench
 ![weapons](images/jpeg/weapons.jpg)
 
-  ### Nine rooms
+  ### 4. Nine rooms
     1. Billiard Room
     2. Study Room
     3. Hall
