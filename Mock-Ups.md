@@ -2,15 +2,15 @@
  ![homePage](images/homePage.png)
 
 ###   1. Create Game
- ![create game page](https://user-images.githubusercontent.com/58026402/75605392-7cce9200-5b08-11ea-829f-034886a52c10.png)
+ ![create game page](images/creat.png)
 
 
 ###   2. Join Game
- ![join game page](https://user-images.githubusercontent.com/58026402/75605417-ae475d80-5b08-11ea-83df-b954b1b482b4.png)
+ ![join game page](images/join.png)
 
 
 ###   3. Waiting for players to join
- ![waiting page](https://user-images.githubusercontent.com/58026402/75605443-df279280-5b08-11ea-9805-a5d718a4ffd9.png)
+ ![waiting page](images/waiting.png)
 
 
 * ## Game Page
