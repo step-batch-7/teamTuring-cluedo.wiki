@@ -1,4 +1,4 @@
-## No of Players
+# No of Players
 
   Cluedo game is played by 3 to 6 players
 
