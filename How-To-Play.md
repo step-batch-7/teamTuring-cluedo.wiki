@@ -1,4 +1,10 @@
+## No of Players
+
+  Cluedo game is played by 3 to 6 players
+
+
 # GamePlay
+
 Try to reach different room in the board. On your turn, you may role both dices and move the number of spaces in any direction. However, there are 3 terms:
 
   * You can't move your pawn diagonally.
@@ -6,6 +12,7 @@ Try to reach different room in the board. On your turn, you may role both dices 
   * You can't move through or on to space of another pawn, unless it is in a room.
 
 # Making a suspicion
+
 As soon as your pawn enters a room on your turn, you may make a suspicion by selecting any pawn and a weapon.
 
 You are now suspecting that the character, weapon and current room is the crime combination.
@@ -29,6 +36,7 @@ The corner rooms on the board have secret passages, during your move, instead of
 Use the notepads to help you keep track of clues.
 
 # Accusation
+
 During your turn, may make an accusation by selecting any pawn and a weapon.
 
 You are now accusing that the character, weapon and current room is the crime combination.
