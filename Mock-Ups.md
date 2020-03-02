@@ -1,5 +1,5 @@
 * ##  Home Page 
- ![homePage](https://user-images.githubusercontent.com/58026402/75605249-1f861100-5b07-11ea-8e98-e2dd172bed41.png)
+ ![homePage](images/homePage.png)
 
 ###   1. Create Game
  ![create game page](https://user-images.githubusercontent.com/58026402/75605392-7cce9200-5b08-11ea-829f-034886a52c10.png)
