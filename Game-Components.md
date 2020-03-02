@@ -3,32 +3,32 @@
 ![homePage](images/png/activity.png)
 
   ### Six characters each representing one of the suspects
-    1.  Colonel Mustard
-    2.  Miss Scarlet
-    3.  Professor Plum
-    4.  Mr. Green
-    5.  Mrs. White
-    6.  Mrs. Peacock
+    1.  Professor Plum
+    2.  Mrs. White
+    3.  Mr. Green
+    4.  Mrs. Peacock
+    5.  Colonel Mustard
+    6.  Miss Scarlet
 
 ![characters](images/jpeg/characters.jpg)
 
   ### Six miniature weapons
-    1. Rope
-    2. Lead Pipe
-    3. Knife
-    4. Wrench
+    1. Revolver
+    2. Dagger
+    3. Lead Pipe
+    4. Rope
     5. Candlestick
-    6. Revolver
+    6. Wrench
 ![weapons](images/jpeg/weapons.jpg)
 
   ### Nine rooms
-    1. Conservatory
-    2. Billiard Room
-    3. Library
-    4. Study Room
-    5. Hall
-    6. Lounge
-    7. Dining Room
-    8. Kitchen
-    9. Ball Room
+    1. Billiard Room
+    2. Study Room
+    3. Hall
+    4. Lounge
+    5. Dining Room
+    6. Ball Room
+    7. Conservatory
+    8. Library
+    9. Kitchen
 ![rooms](images/jpeg/rooms.jpg)
