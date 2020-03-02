@@ -1,5 +1,8 @@
 ## Game Components
-  ### Six character Pawns each representing one of the suspects:
+  ### Game board
+![homePage](images/png/homePage.png)
+
+  ### Six characters each representing one of the suspects
     1.  Colonel Mustard
     2.  Miss Scarlet
     3.  Professor Plum
@@ -13,7 +16,8 @@
     3. Knife
     4. Wrench
     5. Candlestick
-    6. Pistol
+    6. Revolver
+![homePage](images/jpeg/weapons.png)
 
   ### Nine rooms
     1. Conservatory

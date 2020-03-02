@@ -36,7 +36,8 @@ You are now accusing that the character, weapon and current room is the crime co
 Now secret cards will be shown to you.
 
   ## 1. If your accusation is wrong
-GamePlay continues. Move your pawn to the nearest room, but you are not allowed to win and your turn is skipped.
+GamePlay continues.
+You are not allowed to win and your turn is skipped.
 
 You still reveal cards to suspicions.
 
