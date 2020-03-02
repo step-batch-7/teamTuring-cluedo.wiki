@@ -31,4 +31,3 @@
     7. Conservatory
     8. Library
     9. Kitchen
-![rooms](images/jpeg/rooms.jpg)
