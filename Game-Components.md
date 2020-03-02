@@ -1,6 +1,6 @@
 ## Game Components
   ### Game board
-![homePage](images/png/homePage.png)
+![homePage](images/png/activity.png)
 
   ### Six characters each representing one of the suspects
     1.  Colonel Mustard
@@ -17,7 +17,7 @@
     4. Wrench
     5. Candlestick
     6. Revolver
-![homePage](images/jpeg/weapons.png)
+![weapons](images/jpeg/weapons.jpg)
 
   ### Nine rooms
     1. Conservatory
