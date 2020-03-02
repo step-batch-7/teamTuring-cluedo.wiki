@@ -33,7 +33,7 @@
 
    ### 3. When the player is already in the room and has suspected from that room in last turn 
    #### a. for rooms without secret passage  you will directly get the dice to roll
- ![suspected room without secret passage](images/png/homePage.png)
+ ![suspected room without secret passage](images/png/activity.png)
 
    #### b. for rooms with secret passage
 ![suspected room with secret passage](images/png/suspected_room_with_secret_passage.png)
