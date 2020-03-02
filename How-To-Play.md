@@ -1,27 +1,5 @@
-## Game Components
-  ### Six character Pawns each representing one of the suspects:
-    1.  Colonel Mustard
-    2.  Miss Scarlet
-    3.  Professor Plum
-    4.  Mr. Green
-    5.  Mrs. White
-    6.  Mrs. Peacock
-
-  ### Six miniature weapons
-    1. Rope
-    2. Lead Pipe
-    3. Knife
-    4. Wrench
-    5. Candlestick
-    6. Pistol
-
-  ### Nine rooms
-    1. Conservatory
-    2. Billiard Room
-    3. Library
-    4. Study Room
-    5. Hall
-    6. Lounge
-    7. Dining Room
-    8. Kitchen
-    9. Ball Room
+* To help in making the right guess, there are cards of weapon, characters, and room distributed among the players.
+* Each player in his turn has a chance to move around the game board by rolling dices, or to make suspicion if he is in the room.
+* If the Player has already made suspicion in the room last time he has to move outside of the room and come again to make the suspicion.
+* The player has to accuse to make the suspicion firm.
+* If the accusation made by that player goes wrong the player loses the game but still has to show the card to eliminate thother player's suspicion, till someone wins the game. 
