@@ -31,3 +31,4 @@
     7. Dining Room
     8. Kitchen
     9. Ball Room
+![rooms](images/jpeg/rooms.jpg)
