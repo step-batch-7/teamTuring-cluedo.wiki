@@ -1,23 +1,23 @@
 * ##  Home Page 
  ![homePage](images/png/homePage.png)
 
-###   1. Create Game
+   ### 1. Create Game
  ![create game page](images/png/create.png)
 
 
-###   2. Join Game
+   ### 2. Join Game
  ![join game page](images/png/join.png)
 
 
-###   3. Waiting for players to join
+   ### 3. Waiting for players to join
  ![waiting page](images/png/waiting.png)
 
 
 * ## Game Page
-    ### 1. With activities log shown
+   ### 1. With activities log shown
  ![activities page](images/png/activity.png)
 
-  ### 2. With notes shown
+   ### 2. With notes shown
 ![notes page](images/png/notes.png)
 
 * ## Popups
@@ -25,17 +25,17 @@
 ![inside room](images/png/inside_room.png)
 
    ### 2. When the player is already in the room and haven't suspected from that room in last turn 
-#### a. for rooms without secret passage
+   #### a. for rooms without secret passage
 ![inside room](images/png/inside_room.png)
 
-#### b. for rooms with secret passage
+   #### b. for rooms with secret passage
 ![inside room with secret passage](images/png/inside_room_with_secret_passage.png)
 
    ### 3. When the player is already in the room and has suspected from that room in last turn 
-#### a. for rooms without secret passage  you will directly get the dice to roll
+   #### a. for rooms without secret passage  you will directly get the dice to roll
  ![suspected room without secret passage](images/png/homePage.png)
 
-#### b. for rooms with secret passage
+   #### b. for rooms with secret passage
 ![suspected room with secret passage](images/png/suspected_room_with_secret_passage.png)
 
    ### 4. When player wants to suspect/accuse
@@ -45,15 +45,15 @@
 ![rule_out_page](images/png/chance_to_rule_out.png)
 
    ### 6. After player has made a suspicion
-#### a. someone ruled out
+   #### a. someone ruled out
 ![ruled out](images/png/ruled_out.png)
 
-#### b. Nobody has the card to rule out the suspicion
+   #### b. Nobody has the card to rule out the suspicion
 ![no one ruled out](images/png/no_one_ruled_out.png)
 
    ### 7. After player has made a accusation
-#### a. Accusation is wrong
+   #### a. Accusation is wrong
 ![wrong accusation](images/png/wrong_accusation.png)
 
-#### b. Accusation is right
+   #### b. Accusation is right
 ![right accusation](images/png/right_accusation.png)
