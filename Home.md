@@ -7,3 +7,6 @@
     1. Who done it ( Character )\
     2. Where ( Room )\
     3. With what weapon
+
+
+For more information [click here](https://en.wikipedia.org/wiki/Cluedo)
