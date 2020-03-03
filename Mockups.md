@@ -1,4 +1,4 @@
-* ##  Home Page 
+##  Home Page 
  ![homePage](images/png/homePage.png)
 
    ### 1. Create Game
@@ -13,14 +13,14 @@
  ![waiting page](images/png/waiting.png)
 
 
-* ## Game Page
+## Game Page
    ### 1. With activities log shown
  ![activities page](images/png/activity.png)
 
    ### 2. With notes shown
 ![notes page](images/png/notes.png)
 
-* ## Popups
+## Popups
    ### 1. When the player enters the room
 ![inside room](images/png/inside_room.png)
 
