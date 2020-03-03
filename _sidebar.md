@@ -5,3 +5,4 @@
   #### 4. [How To Play](How-To-Play)
   #### 5. [Flow Diagrams](Flow-Diagrams)
   #### 6. [Mockups](Mockups)
+  #### 7. [Contributors](Contributors)
