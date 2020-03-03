@@ -1,2 +1,2 @@
 ## cluedo
-  -by Team-Turing
+  -by Team Turing
