@@ -7,3 +7,5 @@
 5. [Venkata Phaneendra Andukuri](https://github.com/cricket-lover)
 6. [Anil Muraleedharan](https://github.com/anil-muraleedharan)
 7. [Naveen Kumar Vadla](https://github.com/naveen-kumar-vadla)
+
+For More Information about the contributor click on their name.
