@@ -1,2 +1,3 @@
 ## cluedo
-  -by Team Turing
+
+-by Team Turing ![logo](images/png/teamTuringLogo.png)
