@@ -7,6 +7,6 @@
       a. [User Journey](User_Journey)\
       b. [Game Flow](Game_Flow)
   6. Mockups\
-      a. [HomePage](HomePage)\
+      a. [Home Page](HomePage)\
       b. [Game Page](GamePage)
   7. [Contributors](Contributors)
