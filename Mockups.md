@@ -55,5 +55,5 @@
    #### a. Accusation is wrong
 ![wrong accusation](images/png/wrong_accusation.png)
 
-   #### b. Accusation is right
+   #### b. Accusation is right (this popup will displayed for everyone)
 ![right accusation](images/png/right_accusation.png)
