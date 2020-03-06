@@ -22,7 +22,7 @@
 
 #### a. for rooms without secret passage
 
-![inside room](images/png/inside_room.png)
+![inside room](images/png/inside_room_without_secret_passage.png)
 
 #### b. for rooms with secret passage
 
