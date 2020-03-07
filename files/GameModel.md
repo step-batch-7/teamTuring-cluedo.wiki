@@ -1,10 +1,10 @@
 ## Properties
-1. `players` is an array of objects.\
+1. `players` _is an array of objects._\
     Each object contains these details of player.\
-    a.  `id` is a number which is id of the player.\
-    b.  `name` is a string which is name of the player.\
-    c.  `character` is a string which is the character for which they have assigned to.\
-    d.  `position` is a string which is the current position of the player on the dice.\
-    e.  `cards` is an array which consists all the cards they have.
+    a.  `id` _is a number which is id of the player._\
+    b.  `name` _is a string which is name of the player._\
+    c.  `character` _is a string which is the character for which they have assigned to._\
+    d.  `position` _is a string which is the current position of the player on the dice._\
+    e.  `cards` _is an array which consists all the cards they have_.
 
-2. `diceValue` is an array which consists the value of the two dice. 
+2. `diceValue` _is an array which consists the value of the two dice. 
