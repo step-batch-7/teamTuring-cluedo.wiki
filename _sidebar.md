@@ -1,4 +1,4 @@
-## `CLUEDO`
+`CLUEDO`
   1. [Home](Home)
   2. [Game Components](Game-Components)
   3. [Game Setup](Game-Setup)
