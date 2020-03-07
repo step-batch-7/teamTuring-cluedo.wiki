@@ -7,4 +7,4 @@
     d.  `position` _is a string which is the current position of the player on the dice._\
     e.  `cards` _is an array which consists all the cards they have_.
 
-2. `diceValue` _is an array which consists the value of the two dice. 
+2. `diceValue` _is an array which consists the value of the two dice_. 
