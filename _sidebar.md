@@ -4,11 +4,11 @@
   3. [Game Setup](Game-Setup)
   4. [How To Play](How-To-Play)
   5. Flow Diagrams\
-      [User Journey](User-Journey)\
-      [Game Flow](Game-Flow)
+      a. [User Journey](User-Journey)\
+      b. [Game Flow](Game-Flow)
   6. Mockups\
-      [Home Page](HomepageMockups)\
-      [Game Page](GamepageMockups)
+      a. [Home Page](HomepageMockups)\
+      b. [Game Page](GamepageMockups)
   7. Models\
-      [Game](GameModel)
+      a. [Game](GameModel)
   8. [Contributors](Contributors)
