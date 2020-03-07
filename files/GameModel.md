@@ -1,5 +1,6 @@
 ## Properties
-1. `players` _is an array of objects._\
+1. `players` _is an array of objects._
+
     Each object contains these details of player.\
     a.  `id` _is a number which is id of the player._\
     b.  `name` _is a string which is name of the player._\
