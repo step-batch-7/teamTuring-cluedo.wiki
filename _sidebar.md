@@ -11,5 +11,5 @@
       b. [Game Page](GamepageMockups)
   7. Models\
       a. [Game](GameModel)
-  8. [Guide](Guide)
+  8. [Guidelines](Guidelines)
   9. [Contributors](Contributors)
