@@ -9,4 +9,6 @@
   6. Mockups\
       a. [Home Page](HomepageMockups)\
       b. [Game Page](GamepageMockups)
-  7. [Contributors](Contributors)
+  7. Models\
+      a. [Game](GameModel)
+  8. [Contributors](Contributors)
