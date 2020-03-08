@@ -47,7 +47,7 @@ Now secret cards will be shown to you.
 GamePlay continues.
 You are not allowed to win and your turn is skipped.
 
-You still reveal cards to suspicions.
+You still reveal cards to suggestions.
 
   ## 2. If your accusation is correct
 Reveal the confidential cards to everyone.
