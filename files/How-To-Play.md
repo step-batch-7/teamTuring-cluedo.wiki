@@ -9,25 +9,25 @@ Try to reach different room in the board. On your turn, you may role both dices 
 
   * You can't move your pawn diagonally.
   * You can't move to the space you already touch in your turn.
-  * You can't move through or on to space of another pawn, unless it is in a room.
+  * You can't move through or on to the space of another pawn, unless it is in a room.
 
-# Making a suspicion
+# Making a Suggestion
 
-As soon as your pawn enters a room on your turn, you may make a suspicion by selecting any pawn and a weapon.
+As soon as your pawn enters a room on your turn, you may make a suggestion by moving any pawn or no pawn if it's yourself and a weapon to that room.
 
-You are now suspecting that the character, weapon and current room is the crime combination.
+You are now suggesting that the character, weapon and current room is the crime.
 
-Beginning from you one at a time a player who has a card included in your suspicion must rule out your suspicion by secretly showing you one of the suggested cards.
+Beginning from you one at a time a player who has a card included in your suggestion must prove your suggestion false by secretly showing you one of the suggested cards from their hands.
 
-Once one player has done this, no other player needs to do anything about the suspicion.
+Once one player has done this, no other player needs to say anything or show anything about the suggestion.
 
-You are only allowed to make room suspicion for the room you are currently in.
+You are only allowed to make room suggestion for the room you are currently in.
 
-After you make a suspicion you may make an accusation, or end your turn.
+After you make a suggestion you may make an accusation, or end your turn.
 
-If you start your turn in a room another player moved you for a suspicion on a previous turn, you may skip rolling and moving if you like, and make suspicion of your own.
+If you start your turn in a room another player moved you for a suggestion on a previous turn, you may skip rolling and moving if you like, and make suggestion of your own.
 
-Once any player make suspicion in a room, that player, leave that room in order to make another suspicion.
+Once any player make suggestion in a room, that player, leave that room in order to make another suggestion.
 
 If pawns block all doors to the room you are currently in, you are not allowed to leave.
 
