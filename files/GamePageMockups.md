@@ -46,7 +46,7 @@
 
 ![suggest or accuse](images/png/suspect_or_accuse.png)
 
-### 5. When player has a card to rule out the suggestion
+### 5. When player has a card to prove the suggestion is wrong
 
 ![rule_out_page](images/png/chance_to_rule_out.png)
 
