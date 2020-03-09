@@ -16,6 +16,11 @@
 
 ![inside room](images/png/inside_room.png)
 
+### 5. Showing all possible positions to move including rooms highlighted.
+    Here Scarlet got three, she can move to any of the highlighted positions and also to Lounge room.
+
+![possible positions](images/png/showing_possible_positions.png)
+
 ## Popups
 
 ### 1. When the player enters the room
