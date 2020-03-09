@@ -40,7 +40,7 @@
 
 #### b. for rooms with secret passage
 
-![suggested room with secret passage](images/png/suggested_room_with_secret_passage.png)
+![suggested room with secret passage](images/png/suspected_room_with_secret_passage.png)
 
 ### 4. When player wants to suggest/accuse
 
