@@ -22,7 +22,7 @@
 
 ![inside room](images/png/inside_room.png)
 
-### 2. When the player is already in the room and haven't suspected from that room in last turn
+### 2. When the player is already in the room and haven't suggested from that room in last turn
 
 #### a. for rooms without secret passage
 
@@ -32,19 +32,19 @@
 
 ![inside room with secret passage](images/png/inside_room_with_secret_passage.png)
 
-### 3. When the player is already in the room and has suspected from that room in last turn
+### 3. When the player is already in the room and has suggested from that room in last turn
 
 #### a. for rooms without secret passage you will directly get the dice to roll
 
-![suspected room without secret passage](images/png/activity.png)
+![suggested room without secret passage](images/png/activity.png)
 
 #### b. for rooms with secret passage
 
-![suspected room with secret passage](images/png/suspected_room_with_secret_passage.png)
+![suggested room with secret passage](images/png/suggested_room_with_secret_passage.png)
 
-### 4. When player wants to suspect/accuse
+### 4. When player wants to suggest/accuse
 
-![suspect or accuse](images/png/suspect_or_accuse.png)
+![suggest or accuse](images/png/suspect_or_accuse.png)
 
 ### 5. When player has a card to rule out the suspicion
 
