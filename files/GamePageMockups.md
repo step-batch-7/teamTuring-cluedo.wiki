@@ -46,17 +46,17 @@
 
 ![suggest or accuse](images/png/suspect_or_accuse.png)
 
-### 5. When player has a card to rule out the suspicion
+### 5. When player has a card to rule out the suggestion
 
 ![rule_out_page](images/png/chance_to_rule_out.png)
 
-### 6. After player has made a suspicion
+### 6. After player has made a suggestion
 
 #### a. someone ruled out
 
 ![ruled out](images/png/ruled_out.png)
 
-#### b. Nobody has the card to rule out the suspicion
+#### b. Nobody has the card to rule out the suggestion
 
 ![no one ruled out](images/png/no_one_ruled_out.png)
 
