@@ -52,11 +52,11 @@
 
 ### 6. After player has made a suggestion
 
-#### a. someone ruled out
+#### a. someone proved the suggestion is wrong
 
 ![ruled out](images/png/ruled_out.png)
 
-#### b. Nobody has the card to rule out the suggestion
+#### b. Nobody has the card to prove the suggestion is wrong
 
 ![no one ruled out](images/png/no_one_ruled_out.png)
 
