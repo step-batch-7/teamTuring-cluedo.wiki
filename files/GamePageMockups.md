@@ -4,13 +4,17 @@
 
 ![activities page](images/png/activity.png)
 
-### 2. With notes shown
+### 2. With own cards shown
+
+![my cards page](images/png/my_cards.png)
+
+### 3. With notes shown
 
 ![notes page](images/png/notes.png)
 
-### 3. With own cards shown
+### 4. With action tab shown
 
-![my cards page](images/png/my_cards.png)
+![inside room](images/png/inside_room.png)
 
 ## Popups
 
