@@ -4,7 +4,7 @@
 
 ### 1.Host Game
 
-![create game page](images/png/create.png)
+![create game page](images/png/hostGame.png)
 
 ### 2. Join Game
 
