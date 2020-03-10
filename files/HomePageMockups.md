@@ -2,7 +2,7 @@
 
 ![homePage](images/png/homePage.png)
 
-### 1. Create Game
+### 1.Host Game
 
 ![create game page](images/png/create.png)
 
