@@ -40,11 +40,7 @@ Cluedo/
 │   ├── images
 │   │   ├── cards\
 │   │   ├── dice\
-│   │   ├── gameBoard.png
 │   │   ├── playersCharacterFaces\
-│   │   ├── startingTile.jpg
-│   │   ├── teamTuringLogo.png
-│   │   └── tile.jpg
 │   ├── index.html
 │   └── javascript\
 ├── server.js
